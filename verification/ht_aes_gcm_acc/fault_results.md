@@ -5,7 +5,7 @@ Date: 2026-11-28. Design: RTL of branch feature/aes-gcm-acc (HEAD c22ff1d), test
 ## Method and setup
 
 - Nothing in `rtl/` or in the testbench sources was edited. The mutant RTL is a disposable copy under the scratch folder
-  `C:\Users\PC\AppData\Local\Temp\claude\a4837fe1d531f972\adc08dc1-8fc6-4282-9bd5-6c6e7cc32ee9\scratchpad\faults\`
+  `tools/Temp/claude/a4837fe1d531f972/adc08dc1-8fc6-4282-9bd5-6c6e7cc32ee9/scratchpad/faults/`
   (`rtl/` = mutant sources written by `apply_patches.py`, `filelist_mut.f` = copy of `filelist_syn.f` with the 11 patched
   files re-pointed, `patches.json` = every hunk, `logs/` = full logs of this campaign, `logs_build1/` = logs of the first
   build, `obj_*` build folders were deleted after the runs).

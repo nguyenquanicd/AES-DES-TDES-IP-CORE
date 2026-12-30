@@ -124,7 +124,7 @@ The three application classes (legacy payment and card systems, legacy network a
 5. REF-007 is the only place where option registers are specified. This document names registers and fields only by their workbook names.
 6. Conflicts are resolved by an explicit product decision in section 20.
 
-**Naming rule:** the default naming rule of vlsit-rtl-generator, section 2 of `VLSIT_RTL_Design_Rule.md` v2, path `C:\Users\PC\.claude\skills\vlsit-asic-ip-microspec\reference\templates\VLSIT_RTL_Design_Rule.md`, version 2 (rule R-026, chosen by the user on 2026-12-06). The CSR register-name keyword (prefix) is `des` (user answer 2026-12-06).
+**Naming rule:** the default naming rule of vlsit-rtl-generator, section 2 of `VLSIT_RTL_Design_Rule.md` v2, path `tools/.claude/skills/vlsit-asic-ip-microspec/reference/templates/VLSIT_RTL_Design_Rule.md`, version 2 (rule R-026, chosen by the user on 2026-12-06). The CSR register-name keyword (prefix) is `des` (user answer 2026-12-06).
 
 ### 2.3 Compliance declaration
 

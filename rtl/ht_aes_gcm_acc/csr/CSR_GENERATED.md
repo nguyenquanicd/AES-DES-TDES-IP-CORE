@@ -4,9 +4,9 @@ Do not edit these files by hand (rule R-073). Change the workbook and run `vlsit
 
 | Item | Value |
 |---|---|
-| Generator | C:\HQuan\102_MyGithub\APB-CSR-Generator\CSR_Generation.py |
+| Generator | ../APB-CSR-Generator/CSR_Generation.py |
 | Generator commit | a5ec92e |
-| Workbook | C:\HQuan\102_MyGithub\AES-128-256\doc\ht_aes_gcm_acc\aesgcm_CSR.xlsx |
+| Workbook | doc/ht_aes_gcm_acc/aesgcm_CSR.xlsx |
 | Workbook SHA-256 | 3bce6f9eee317fa1eccb0028ea3acae0a4c0cdfc1ea9a21cea9d9276eaa97a6e |
 | Sheet | CSR |
 | Module | m_vlsit_csr_aesgcm |

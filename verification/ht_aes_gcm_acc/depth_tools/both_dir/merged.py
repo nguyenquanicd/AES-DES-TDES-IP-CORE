@@ -1,5 +1,5 @@
 import re,math
-src=open("C:/HQuan/102_MyGithub/AES-128-256/rtl/ht_aes128_256/m_aes128_256_sbox.sv").read()
+src=open("rtl/ht_aes128_256/m_aes128_256_sbox.sv").read()
 def getmap(name):
     m=re.search(r"function automatic logic \[7:0\] "+name+r"\(.*?endfunction",src,re.S).group(0)
     rows={}
